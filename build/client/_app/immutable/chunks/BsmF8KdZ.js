@@ -1,0 +1,1 @@
+import{w as r}from"./Boi7Wdt2.js";import{a}from"./BrZu7zdc.js";const e=r(null);async function c(){try{const t=await a();e.set(t)}catch(t){const s=typeof t=="string"?t:t?.message?String(t.message):String(t??"");if(s.includes("Usted no tiene permiso")||s.includes("403")||s.includes("Forbidden"))return;console.error("Error cargando stats de reclamos:",t)}}export{e as c,c as r};
